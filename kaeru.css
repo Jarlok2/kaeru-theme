@@ -1,0 +1,2176 @@
+/* ===== LA MELODÍA DE KAERU — FICHA D&D5e KAERU STYLE v4 — revisión conservadora Foundry VTT v14.371 — D&D5e 6.0.6 ===== */
+/* ===== PALETA KAERU ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet),
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) {
+    --kaeru-beige: #FAF3E4;
+    --kaeru-beige-2: #F3E7CF;
+    --kaeru-brown: #8B6848;
+    --kaeru-brown-dark: #443C34;
+    --kaeru-green: #6F8F63;
+    --kaeru-green-dark: #58744F;
+    --kaeru-blue: #6E9BA8;
+    --kaeru-yellow: #E5B85C;
+    --kaeru-white: #FFFFFF;
+    --kaeru-xp-bg: #E2D2B8;
+    --kaeru-input-bg: #FFFDF7;
+    --kaeru-input-text: #5B4636;
+    --kaeru-success: #6F8F63;
+    --kaeru-success-dark: #58744F;
+    --kaeru-failure: #B85C5C;
+    --kaeru-failure-dark: #873F3F;
+    --kaeru-border-soft: rgba(139, 104, 72, 0.35);
+    --kaeru-shadow: 0 2px 5px rgba(80, 60, 40, 0.10);
+    --kaeru-shadow-small: 0 1px 3px rgba(80, 60, 40, 0.08);
+}
+/* ===== ASPECTO GENERAL ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet),
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) {
+    color: var(--kaeru-brown-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .window-content,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .window-content {
+    background: var(--kaeru-beige);
+    color: var(--kaeru-brown-dark);
+}
+/* ===== FONDOS GENERALES Evita fondos oscuros heredados del sistema D&D5e ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet),
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)),
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .window-content,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .window-content,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .form-group,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .form-group,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .form-fields,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .form-fields,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) fieldset,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) fieldset,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) fieldset.card,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) fieldset.card,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .card,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .card,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .standard-form,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .standard-form,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .application,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .application {
+    background-color: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .card,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .card {
+    color: var(--kaeru-brown-dark);
+}
+/* ===== CABECERAS VERDES ===== */
+/* Cabeceras principales */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3.icon,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3.icon,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills h3,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills h3,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves h3,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves h3,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools h3,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools h3,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3:has(.fa-hammer),
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3:has(.fa-hammer) {
+    background: var(--kaeru-green);
+    color: var(--kaeru-white);
+    border-color: var(--kaeru-brown);
+    border-radius: 8px;
+}
+/* Texto e iconos */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3.icon span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3.icon span,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3.icon i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3.icon i,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3.icon dnd5e-icon,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3.icon dnd5e-icon,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills h3 span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills h3 span,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills h3 i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills h3 i,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves h3 span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves h3 span,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves h3 i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves h3 i,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools h3 span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools h3 span,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools h3 i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools h3 i,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3:has(.fa-hammer) i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3:has(.fa-hammer) i,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3:has(.fa-hammer) span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3:has(.fa-hammer) span {
+    color: var(--kaeru-white);
+}
+/* ===== CABECERA / BANNER KAERU ===== */
+
+:where(body.kaeru-banner) .dnd5e2.actor .sheet-header {
+    position: relative;
+    background-image: none !important;
+}
+
+:where(body.kaeru-banner) .dnd5e2.actor .sheet-header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: calc(100% + 100px);
+    background-image: url("../assets/banner_kaeru.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    z-index: -1;
+    pointer-events: none;
+}
+
+:where(body.kaeru-banner) .dnd5e2.actor .sheet-header {
+    isolation: isolate;
+}
+/* ===== TIPO DE PERSONAJE ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pill-lg.texture.type,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pill-lg.texture.type {
+    background: var(--kaeru-beige);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 10px;
+    color: var(--kaeru-brown-dark);
+    box-shadow: var(--kaeru-shadow);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pill-lg.texture.type .title,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pill-lg.texture.type .title {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pill-lg.texture.type .subtitle,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pill-lg.texture.type .subtitle {
+    color: var(--kaeru-brown-dark);
+}
+/* ===== CARACTERÍSTICAS PRINCIPALES FUE / DES / CON / INT / SAB / CAR ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 2px solid var(--kaeru-brown) !important;
+    border-radius: 50% !important;
+    clip-path: none !important;
+    box-shadow: var(--kaeru-shadow) !important;
+}
+/* Contenido */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .label,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .mod,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .mod,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .score,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .score,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .sign,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .sign {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Nombre de característica */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .label {
+    color: var(--kaeru-green-dark) !important;
+}
+/* Modificador */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .mod,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .mod {
+    color: var(--kaeru-green) !important;
+}
+/* Puntuación */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score .score,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score .score {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Elimina decoraciones hexagonales originales */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score::before,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score::before,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-score::after,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-score::after {
+    content: none !important;
+    display: none !important;
+}
+/* ===== PUNTUACIÓN INFERIOR DE LAS CARACTERÍSTICAS ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .ability-scores .ability-score .score,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .ability-scores .ability-score .score {
+    background: var(--kaeru-beige-2) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 6px !important;
+    box-shadow: 0 1px 2px rgba(80, 60, 40, 0.15) !important;
+    font-weight: 600;
+}
+/* ===== RETRATO ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .portrait,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .portrait {
+    background: var(--kaeru-beige);
+    border: 2px solid var(--kaeru-brown);
+    border-radius: 14px;
+    box-shadow: 0 3px 7px rgba(80, 60, 40, 0.14);
+    overflow: hidden;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .portrait img,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .portrait img {
+    border-radius: 11px;
+}
+/* ===== ESTADÍSTICAS BAJO EL RETRATO Iniciativa / Velocidad / Competencia ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .lozenge,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .lozenge {
+    background: var(--kaeru-beige-2);
+    border: 1px solid var(--kaeru-brown);
+    color: var(--kaeru-brown-dark);
+    border-radius: 9px;
+    box-shadow: var(--kaeru-shadow-small);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .lozenge .value,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .lozenge .value {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .lozenge .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .lozenge .label {
+    color: var(--kaeru-brown-dark);
+}
+/* ===== PUNTOS DE GOLPE / DADOS DE GOLPE ===== */
+/* Etiquetas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .meter-group > .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .meter-group > .label {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-sheets) .hit-points .label,
+:where(body.kaeru-sheets) .hit-points .label .value,
+:where(body.kaeru-sheets) .hit-points .label .separator,
+:where(body.kaeru-sheets) .hit-points .label .max,
+:where(body.kaeru-sheets) .hit-dice .label,
+:where(body.kaeru-sheets) .hit-dice .label .value,
+:where(body.kaeru-sheets) .hit-dice .label .separator,
+:where(body.kaeru-sheets) .hit-dice .label .max {
+    color: var(--kaeru-beige) !important;
+    text-shadow: 0 1px 2px rgba(68, 60, 52, 0.45) !important;
+}
+/* Medidores */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .meter,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .meter {
+    background: var(--kaeru-beige-2);
+    border: 1px solid var(--kaeru-brown);
+    color: var(--kaeru-brown-dark);
+    border-radius: 9px;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .meter .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .meter .label {
+    color: var(--kaeru-brown-dark);
+}
+/* Bordes */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .hit-points,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .hit-points,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .hit-dice,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .hit-dice {
+    border-color: var(--kaeru-brown);
+}
+/* ===== CLASE DE ARMADURA — ESCUDO ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .stats .ac-badge,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .stats .ac-badge,
+:where(body.kaeru-sheets) .ac-badge {
+    background: var(--kaeru-beige-2) !important;
+    border: 2px solid var(--kaeru-brown) !important;
+    border-radius: 0 !important;
+    clip-path: polygon( 8% 0%, 92% 0%, 100% 12%, 96% 62%, 80% 82%, 50% 100%, 20% 82%, 4% 62%, 0% 12% );
+    width: 52px !important;
+    height: 62px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: none !important;
+}
+/* Número de CA */
+:where(body.kaeru-sheets) .ac-badge > div {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: var(--kaeru-green-dark) !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+/* ===== HABILIDADES ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills {
+    background: var(--kaeru-beige);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 9px;
+    box-shadow: var(--kaeru-shadow);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills ul,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills ul {
+    background: var(--kaeru-beige);
+    border-color: var(--kaeru-brown);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills li,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills li {
+    border-color: var(--kaeru-border-soft);
+}
+/* Nombre */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills .skill-name,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills .skill-name {
+    color: var(--kaeru-brown-dark);
+}
+/* Característica */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills .ability,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills .ability {
+    color: var(--kaeru-green);
+}
+/* Bonificador */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills .bonus,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills .bonus {
+    color: var(--kaeru-green-dark);
+}
+/* Pasiva */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills .passive,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills .passive {
+    color: var(--kaeru-blue);
+}
+/* Hover */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .skills li:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .skills li:hover {
+    background: rgba(229, 184, 92, 0.20);
+}
+/* ===== TIRADAS DE SALVACIÓN ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves {
+    background: var(--kaeru-beige);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 9px;
+    box-shadow: var(--kaeru-shadow);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves ul,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves ul {
+    background: var(--kaeru-beige);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves li,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves li,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves li[data-ability],
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves li[data-ability] {
+    border-color: var(--kaeru-border-soft);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves .name,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves .name,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves .saving-throw.full,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves .saving-throw.full {
+    color: var(--kaeru-brown-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves .saving-throw.abbr,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves .saving-throw.abbr {
+    color: var(--kaeru-green);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves .bonus,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves .bonus {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves li:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves li:hover,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .saves li[data-ability]:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .saves li[data-ability]:hover {
+    background: rgba(229, 184, 92, 0.20);
+}
+/* ===== TIPOS DE ARMADURA ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pills .pill,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pills .pill {
+    background: var(--kaeru-beige);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 20px;
+    color: var(--kaeru-brown-dark);
+    transition: background 0.15s ease, transform 0.15s ease;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pills .pill .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pills .pill .label {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pills .pill:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pills .pill:hover {
+    background: var(--kaeru-yellow);
+    border-color: var(--kaeru-brown);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .pills .pill:hover .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .pills .pill:hover .label {
+    color: var(--kaeru-brown-dark);
+}
+/* ===== HERRAMIENTAS ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools {
+    background: var(--kaeru-beige);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 9px;
+    box-shadow: var(--kaeru-shadow);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools h3,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools h3 {
+    background: var(--kaeru-green);
+    color: var(--kaeru-white);
+    border-color: var(--kaeru-brown);
+    border-radius: 8px;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools h3 i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools h3 i,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools h3 span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools h3 span {
+    color: var(--kaeru-white);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools ul,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools ul {
+    background: var(--kaeru-beige);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools li,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools li {
+    border-color: var(--kaeru-border-soft);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools .ability,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools .ability {
+    color: var(--kaeru-green);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools .tool-name,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools .tool-name {
+    color: var(--kaeru-brown-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools .bonus,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools .bonus {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .tools li:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .tools li:hover {
+    background: rgba(229, 184, 92, 0.20);
+}
+/* ===== PESO / CARGA ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance.card,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance.card {
+    background: var(--kaeru-beige);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 9px;
+    color: var(--kaeru-brown-dark);
+    box-shadow: var(--kaeru-shadow);
+}
+/* Barra */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .meter,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .meter {
+    background: var(--kaeru-beige-2);
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 9px;
+}
+/* Zona del icono y valores */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .meter .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .meter .label {
+    background: var(--kaeru-green);
+    color: var(--kaeru-white);
+    border-radius: 6px;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .meter .label i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .meter .label i {
+    color: var(--kaeru-white);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .meter .label .value,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .meter .label .value,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .meter .label .separator,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .meter .label .separator,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .meter .label .max,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .meter .label .max {
+    color: var(--kaeru-white);
+}
+/* Información inferior */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .info,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .info {
+    background: var(--kaeru-beige);
+    color: var(--kaeru-brown-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .info .label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .info .label {
+    color: var(--kaeru-green-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .encumbrance .info .value,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .encumbrance .info .value {
+    color: var(--kaeru-brown-dark);
+}
+/* ===== INVENTARIO / RASGOS ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory.inventory-element,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory.inventory-element {
+    background: var(--kaeru-beige);
+    color: var(--kaeru-brown-dark);
+}
+/* Tarjetas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .items-section.card,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .items-section.card {
+    background: var(--kaeru-beige) !important;
+    border: 1px solid var(--kaeru-brown);
+    border-radius: 9px;
+    box-shadow: var(--kaeru-shadow);
+    overflow: hidden;
+}
+/* Cabecera */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .items-header.header,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .items-header.header {
+    background: var(--kaeru-green) !important;
+    color: var(--kaeru-white);
+    border-color: var(--kaeru-brown);
+}
+/* Texto de cabecera */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .items-header h3,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .items-header h3,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .items-header .item-header,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .items-header .item-header {
+    color: var(--kaeru-white) !important;
+}
+/* Lista */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-list,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-list {
+    background: var(--kaeru-beige);
+}
+/* Filas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-row,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-row {
+    background: var(--kaeru-beige);
+    color: var(--kaeru-brown-dark);
+    border-color: var(--kaeru-border-soft);
+}
+/* Nombre */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-name,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-name {
+    color: var(--kaeru-brown-dark);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-name .title,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-name .title {
+    color: var(--kaeru-green-dark);
+}
+/* Detalles */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-detail,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-detail {
+    color: var(--kaeru-brown-dark);
+}
+/* Controles */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-controls i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-controls i {
+    color: var(--kaeru-green-dark);
+}
+/* Hover */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-row:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-row:hover {
+    background: rgba(229, 184, 92, 0.20);
+}
+/* Descripción */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .item-description,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .item-description {
+    background: var(--kaeru-beige-2);
+    color: var(--kaeru-brown-dark);
+    border-color: var(--kaeru-border-soft);
+}
+/* ===== BUSCADOR DEL INVENTARIO ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory search,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory search,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory search input,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory search input {
+    background: var(--kaeru-beige);
+    color: var(--kaeru-brown-dark);
+    border-color: var(--kaeru-brown);
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory search button,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory search button {
+    background: var(--kaeru-beige-2);
+    color: var(--kaeru-green-dark);
+    border-color: var(--kaeru-brown);
+}
+/* ===== MONEDAS ===== */
+/* Contenedor */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .currency,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .currency {
+    background: var(--kaeru-beige-2) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 9px !important;
+    box-shadow: none !important;
+}
+/* Cada moneda */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .currency label,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .currency label {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border-color: var(--kaeru-brown) !important;
+    border-radius: 6px !important;
+}
+/* Campos numéricos */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .currency input,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .currency input {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 5px !important;
+    box-shadow: none !important;
+}
+/* Campo activo */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .currency input:focus,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .currency input:focus {
+    background: var(--kaeru-white) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border-color: var(--kaeru-green) !important;
+    box-shadow: 0 0 0 2px rgba(111, 143, 99, 0.25) !important;
+}
+/* Botón de administrar monedas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .currency button,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .currency button {
+    background: var(--kaeru-green) !important;
+    color: var(--kaeru-white) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 6px !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .currency button i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .currency button i {
+    color: var(--kaeru-white) !important;
+}
+/* ===== SINTONIZACIÓN ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement {
+    background: var(--kaeru-beige-2) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+/* Icono */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement i,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement i {
+    color: var(--kaeru-green) !important;
+}
+/* 0 / 3 */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement .value,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement .value,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement .separator,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement .separator,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement .max,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement .max {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Número actual */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement .value,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement .value {
+    font-weight: 700 !important;
+}
+/* Hover */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) dnd5e-inventory .attunement:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) dnd5e-inventory .attunement:hover {
+    background: var(--kaeru-beige) !important;
+    border-color: var(--kaeru-green) !important;
+}
+/* ===== ENCABEZADOS DE RASGOS / ARMADURA / HERRAMIENTAS ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) h3.icon,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) h3.icon {
+    background: var(--kaeru-green);
+    color: var(--kaeru-white);
+    border-color: var(--kaeru-brown);
+    border-radius: 8px;
+}
+/* ===== TIRADAS DE SALVACIÓN CONTRA MUERTE ===== */
+/* Panel */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves {
+    background: var(--kaeru-beige-2) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 9px !important;
+    box-shadow: none !important;
+}
+/* Botón central */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .death-save,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .death-save {
+    background: var(--kaeru-beige) !important;
+    border: 2px solid var(--kaeru-brown) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+/* Icono del cráneo */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .death-save dnd5e-icon,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .death-save dnd5e-icon {
+    --icon-fill: var(--kaeru-brown) !important;
+}
+/* Grupos de círculos */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .pips,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .pips {
+    background: transparent !important;
+}
+/* Círculos vacíos */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .pip,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .pip {
+    background: var(--kaeru-beige) !important;
+    border: 2px solid var(--kaeru-brown) !important;
+    box-shadow: none !important;
+}
+/* Éxitos marcados */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .pip:not(.failure)[aria-pressed="true"],
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .pip:not(.failure)[aria-pressed="true"] {
+    background: var(--kaeru-success) !important;
+    border-color: var(--kaeru-success-dark) !important;
+}
+/* Fallos marcados */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .pip.failure[aria-pressed="true"],
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .pip.failure[aria-pressed="true"] {
+    background: var(--kaeru-failure) !important;
+    border-color: var(--kaeru-failure-dark) !important;
+}
+/* Hover */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .death-saves .pip:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .death-saves .pip:hover {
+    background: var(--kaeru-yellow) !important;
+    border-color: var(--kaeru-brown) !important;
+}
+/* ===== SELECTOR DE CLASE ORIGINAL — DESHABILITADO ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) select[name="system.details.originalClass"],
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) select[name="system.details.originalClass"] {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+}
+/* Opciones */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) select[name="system.details.originalClass"] option,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) select[name="system.details.originalClass"] option {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Estado deshabilitado */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) select[name="system.details.originalClass"]:disabled,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) select[name="system.details.originalClass"]:disabled {
+    background: var(--kaeru-beige-2) !important;
+    color: var(--kaeru-brown-dark) !important;
+    opacity: 1 !important;
+    cursor: default !important;
+}
+/* ===== NIVEL Y EXPERIENCIA ===== */
+/* Insignia de nivel */
+:where(body.kaeru-sheets) .level-badge {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-green-dark) !important;
+    border: 2px solid var(--kaeru-brown) !important;
+    border-radius: 50% !important;
+    box-shadow: 0 2px 4px rgba(68, 60, 52, 0.25) !important;
+}
+/* Experiencia */
+:where(body.kaeru-sheets) .xp-label {
+    color: var(--kaeru-brown-dark) !important;
+}
+
+:where(body.kaeru-sheets) .xp-label .value,
+:where(body.kaeru-sheets) .xp-label .separator,
+:where(body.kaeru-sheets) .xp-label .max {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Barra */
+:where(body.kaeru-sheets) .xp-bar {
+    background: var(--kaeru-xp-bg) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+}
+/* Parte rellenada */
+:where(body.kaeru-sheets) .xp-bar::before {
+    background: var(--kaeru-green) !important;
+}
+/* ===== DESCANSO CORTO / DESCANSO LARGO ===== */
+
+:where(body.kaeru-sheets) .sheet-header-buttons .gold-button {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-green-dark) !important;
+    border: 2px solid var(--kaeru-brown) !important;
+    box-shadow: 0 2px 4px rgba(68, 60, 52, 0.20) !important;
+}
+/* Iconos */
+:where(body.kaeru-sheets) .sheet-header-buttons .gold-button i {
+    color: var(--kaeru-green-dark) !important;
+}
+/* Hover */
+:where(body.kaeru-sheets) .sheet-header-buttons .gold-button:hover {
+    background: var(--kaeru-beige-2) !important;
+    color: var(--kaeru-green) !important;
+    border-color: var(--kaeru-green) !important;
+}
+/* Selectores */
+:where(body.kaeru-sheets) fieldset[data-application-part="configuration"] select {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 6px !important;
+}
+/* Opciones */
+:where(body.kaeru-sheets) fieldset[data-application-part="configuration"] select option {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Hover */
+:where(body.kaeru-sheets) fieldset[data-application-part="configuration"] select:hover {
+    border-color: var(--kaeru-green) !important;
+}
+/* Bonificación situacional */
+:where(body.kaeru-sheets) dialog.roll-configuration input[name="roll.0.situational"] {
+    background: var(--kaeru-input-bg) !important;
+    color: var(--kaeru-input-text) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 5px !important;
+    box-shadow: none !important;
+}
+/* ===== DOTES / CAMPOS CARD ===== */
+
+:where(body.kaeru-items) :where(.dnd5e2.item, .dnd5e2.item-sheet, .dnd5e.sheet.item) fieldset.card,
+:where(body.kaeru-sheets) :where(:not(.item, .item-sheet).dnd5e2) fieldset.card {
+    background: var(--kaeru-beige-2) !important;
+    border-color: var(--kaeru-brown) !important;
+}
+
+:where(body.kaeru-items) :where(.dnd5e2.item, .dnd5e2.item-sheet, .dnd5e.sheet.item) fieldset.card legend,
+:where(body.kaeru-sheets) :where(:not(.item, .item-sheet).dnd5e2) fieldset.card legend {
+    color: var(--kaeru-green-dark) !important;
+    font-weight: 700;
+}
+
+:where(body.kaeru-items) :where(.dnd5e2.item, .dnd5e2.item-sheet, .dnd5e.sheet.item) fieldset.card label,
+:where(body.kaeru-sheets) :where(:not(.item, .item-sheet).dnd5e2) fieldset.card label {
+    color: var(--kaeru-input-text) !important;
+}
+
+:where(body.kaeru-items) :where(.dnd5e2.item, .dnd5e2.item-sheet, .dnd5e.sheet.item) fieldset.card .hint,
+:where(body.kaeru-sheets) :where(:not(.item, .item-sheet).dnd5e2) fieldset.card .hint {
+    color: var(--kaeru-brown) !important;
+}
+/* ===== INTERACCIÓN GENERAL ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) a:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) a:hover,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) button:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) button:hover {
+    color: var(--kaeru-green);
+}
+/* ===== KAERU — ETIQUETA DE CLASE ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .classes,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .classes {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .classes .class,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .classes .class {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 9px !important;
+    box-shadow: var(--kaeru-shadow) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .classes .class .title,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .classes .class .title {
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .classes .class .level,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .classes .class .level,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .classes .class .level span,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .classes .class .level span {
+    color: var(--kaeru-green-dark) !important;
+}
+/* ===== KAERU — CONTENIDO DE DESCRIPCIONES ===== */
+/* Texto general */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Párrafos */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content p,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content p {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Encabezados */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content h1,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content h1,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content h2,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content h2,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content h3,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content h3,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content h4,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content h4,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content h5,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content h5,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content h6,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content h6 {
+    color: var(--kaeru-green-dark) !important;
+}
+/* Texto en negrita */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content strong,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content strong,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content b,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content b {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Listas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content ul,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content ul,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content ol,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content ol,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content li,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content li {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Enlaces internos */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content a,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content a {
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content a:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content a:hover {
+    color: var(--kaeru-green) !important;
+}
+/* Tablas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content th,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content th,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content td,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content td {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* ===== KAERU — TABLAS EN DESCRIPCIONES ===== */
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border-collapse: collapse;
+    border: 1px solid var(--kaeru-brown) !important;
+}
+/* Cabecera */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table thead,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table thead {
+    background: var(--kaeru-green) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table thead tr,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table thead tr,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table thead td,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table thead td,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table thead th,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table thead th {
+    background: var(--kaeru-green) !important;
+    color: var(--kaeru-white) !important;
+    border-color: var(--kaeru-brown) !important;
+    font-weight: 700;
+}
+/* Cuerpo */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table tbody,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table tbody,
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table tbody tr,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table tbody tr {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table tbody td,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table tbody td {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border-color: var(--kaeru-border-soft) !important;
+}
+/* Filas alternas */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table tbody tr:nth-child(even) td,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table tbody tr:nth-child(even) td {
+    background: var(--kaeru-beige-2) !important;
+}
+/* Enlaces dentro de la tabla */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table a,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table a {
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) .editor-content table a:hover,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) .editor-content table a:hover {
+    color: var(--kaeru-green) !important;
+}
+/* ===== KAERU — DATOS DE BIOGRAFÍA SOBRE EL BANNER ===== */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .characteristics {
+    width: calc(100% + 8px) !important;
+    margin-right: -30px !important;
+    box-sizing: border-box !important;
+    background: rgba(250, 243, 228, 0.92) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 10px !important;
+    padding: 8px 12px !important;
+    box-shadow: 0 2px 5px rgba(68, 60, 52, 0.15) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .characteristics .label {
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .characteristics .value {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* ===== KAERU — BÚSQUEDA DE EFECTOS ===== */
+
+:where(body.kaeru-sheets) .dnd5e2.actor search input[placeholder="Buscar efectos"] {
+    background: var(--kaeru-input-bg) !important;
+    color: var(--kaeru-input-text) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 8px !important;
+    box-shadow: var(--kaeru-shadow-small) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor search input[placeholder="Buscar efectos"]::placeholder {
+    color: var(--kaeru-brown) !important;
+    opacity: 0.75;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor search .filter-control {
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor search .filter-control:hover {
+    color: var(--kaeru-green) !important;
+}
+/* ===== KAERU — PESTAÑAS LATERALES ===== */
+/* Pestañas */
+:where(body.kaeru-sheets) .dnd5e2.actor .tabs .item.control {
+    color: var(--kaeru-brown-dark) !important;
+    background: var(--kaeru-beige) !important;
+    border-color: var(--kaeru-brown) !important;
+}
+/* Iconos */
+:where(body.kaeru-sheets) .dnd5e2.actor .tabs .item.control i {
+    color: var(--kaeru-green-dark) !important;
+}
+/* Pestaña activa */
+:where(body.kaeru-sheets) .dnd5e2.actor .tabs .item.control.active {
+    color: var(--kaeru-white) !important;
+    background: var(--kaeru-green) !important;
+    border-color: var(--kaeru-brown) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .tabs .item.control.active i {
+    color: var(--kaeru-white) !important;
+}
+/* Al pasar el ratón */
+:where(body.kaeru-sheets) .dnd5e2.actor .tabs .item.control:hover {
+    background: var(--kaeru-beige-2) !important;
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .tabs .item.control:hover i {
+    color: var(--kaeru-green-dark) !important;
+}
+/* ===== KAERU — PESTAÑA RASGOS ESPECIALES ===== */
+/* Tarjetas */
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] fieldset.card {
+    background: var(--kaeru-beige-2) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 10px !important;
+}
+/* Títulos: Clase, Dotes, Rasgos Raciales, etc. */
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] fieldset.card legend {
+    color: var(--kaeru-green-dark) !important;
+    background: var(--kaeru-beige-2) !important;
+    font-weight: 700 !important;
+}
+/* Nombres de los rasgos */
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] .form-group > label {
+    color: var(--kaeru-brown-dark) !important;
+}
+/* Texto explicativo */
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] .hint {
+    color: var(--kaeru-brown-dark) !important;
+    opacity: 0.8 !important;
+}
+/* Campos de texto/número */
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] input,
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] select {
+    background: var(--kaeru-input-bg) !important;
+    color: var(--kaeru-input-text) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+}
+/* Select deshabilitado de Clase Original */
+:where(body.kaeru-sheets) .dnd5e2.actor .tab[data-tab="specialTraits"] select:disabled {
+    background: var(--kaeru-input-bg) !important;
+    color: var(--kaeru-brown-dark) !important;
+    opacity: 1 !important;
+}
+/* ===== KAERU — RAZA DEL PERSONAJE ===== */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .race {
+    background: var(--kaeru-beige) !important;
+    color: var(--kaeru-brown-dark) !important;
+    border: 1px solid var(--kaeru-brown) !important;
+    border-radius: 9px !important;
+    box-shadow: var(--kaeru-shadow) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .race .title {
+    color: var(--kaeru-green-dark) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .race .subtitle {
+    color: var(--kaeru-brown) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .race .gold-icon {
+    background: var(--kaeru-beige-2) !important;
+}
+/* KAERU - Tooltips de habilidades */
+:where(body.kaeru-tooltips) #tooltip,
+:where(body.kaeru-tooltips) .locked-tooltip {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+    border: 2px solid #8B6848 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px #00000040 !important;
+}
+
+:where(body.kaeru-tooltips) #tooltip h1,
+:where(body.kaeru-tooltips) #tooltip h2,
+:where(body.kaeru-tooltips) #tooltip h3,
+:where(body.kaeru-tooltips) #tooltip h4,
+:where(body.kaeru-tooltips) .locked-tooltip h1,
+:where(body.kaeru-tooltips) .locked-tooltip h2,
+:where(body.kaeru-tooltips) .locked-tooltip h3,
+:where(body.kaeru-tooltips) .locked-tooltip h4 {
+    color: #58744F !important;
+}
+
+:where(body.kaeru-tooltips) #tooltip p,
+:where(body.kaeru-tooltips) #tooltip strong,
+:where(body.kaeru-tooltips) #tooltip .description,
+:where(body.kaeru-tooltips) .locked-tooltip p,
+:where(body.kaeru-tooltips) .locked-tooltip strong,
+:where(body.kaeru-tooltips) .locked-tooltip .description {
+    color: #443C34 !important;
+}
+/* ===== KAERU - PERSONALIZACIÓN DEL CHAT ===== */
+/* Mensajes del chat */
+:where(body.kaeru-chat) .chat-message {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+    border: 1px solid #8B6848 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 5px #00000020 !important;
+}
+/* Cabecera del mensaje */
+:where(body.kaeru-chat) .chat-message .message-header {
+    color: #8B6848 !important;
+}
+
+:where(body.kaeru-chat) .chat-message .message-sender {
+    color: #58744F !important;
+    font-weight: bold !important;
+}
+
+:where(body.kaeru-chat) .chat-message .message-metadata,
+:where(body.kaeru-chat) .chat-message .whisper-to {
+    color: #8B6848 !important;
+}
+/* Tarjetas de objetos y acciones */
+:where(body.kaeru-chat) .chat-message .chat-card,
+:where(body.kaeru-chat) .chat-message .item-card,
+:where(body.kaeru-chat) .chat-message .card-header,
+:where(body.kaeru-chat) .chat-message .card-content,
+:where(body.kaeru-chat) .chat-message .description {
+    background: #F3E7CF !important;
+    color: #443C34 !important;
+    border-color: #C9B89A !important;
+    border-radius: 6px !important;
+}
+/* Títulos */
+:where(body.kaeru-chat) .chat-message h1,
+:where(body.kaeru-chat) .chat-message h2,
+:where(body.kaeru-chat) .chat-message h3,
+:where(body.kaeru-chat) .chat-message h4,
+:where(body.kaeru-chat) .chat-message .item-name {
+    color: #58744F !important;
+}
+/* Texto de las descripciones */
+:where(body.kaeru-chat) .chat-message p {
+    color: #443C34 !important;
+}
+/* Botones de ataque, daño y acciones */
+:where(body.kaeru-chat) .chat-message button {
+    background: #6F8F63 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #58744F !important;
+    border-radius: 5px !important;
+    font-weight: bold !important;
+}
+
+:where(body.kaeru-chat) .chat-message button:hover {
+    background: #58744F !important;
+    color: #FFFFFF !important;
+}
+
+:where(body.kaeru-chat) .chat-message button i {
+    color: #FFFFFF !important;
+}
+/* Botones de daño */
+:where(body.kaeru-chat) .chat-message button[data-action="damage"],
+:where(body.kaeru-chat) .chat-message button[data-action="rollDamage"] {
+    background: #8B6848 !important;
+    border-color: #725438 !important;
+}
+/* Resultados de dados */
+:where(body.kaeru-chat) .chat-message .dice-formula,
+:where(body.kaeru-chat) .chat-message .dice-total {
+    background: #F3E7CF !important;
+    color: #443C34 !important;
+    border: 1px solid #C9B89A !important;
+    border-radius: 5px !important;
+}
+
+:where(body.kaeru-chat) .chat-message .dice-total {
+    color: #58744F !important;
+    font-weight: bold !important;
+}
+/* Mensajes privados */
+:where(body.kaeru-chat) .chat-message.whisper {
+    background: #E8EEF0 !important;
+    border: 1px solid #6E9BA8 !important;
+}
+/* Tiradas ciegas */
+:where(body.kaeru-chat) .chat-message.blind {
+    background: #E8DFED !important;
+    border: 1px solid #9683A3 !important;
+}
+/* KAERU - Subtítulos de las tarjetas del chat */
+:where(body.kaeru-chat) .chat-message .subtitle,
+:where(body.kaeru-chat) .chat-message .item-subtitle,
+:where(body.kaeru-chat) .chat-message .card-header .subtitle {
+    color: #75634F !important;
+}
+/* ===== KAERU - CAMPOS DE LAS FICHAS DE OBJETOS ===== */
+/* Variables de color */
+:where(body.kaeru-items) .dnd5e2.sheet.item,
+:where(body.kaeru-items) .dnd5e2.item-sheet,
+:where(body.kaeru-items) .dnd5e.sheet.item {
+    --color-text-primary: #443C34;
+    --color-text-secondary: #75634F;
+    --color-text-tertiary: #8B6848;
+    --color-text-emphatic: #443C34;
+    --color-form-label: #58744F;
+    --color-form-hint: #75634F;
+    --color-text-dark-primary: #443C34;
+}
+/* Campos de texto, números y desplegables */
+:where(body.kaeru-items) .dnd5e2.sheet.item :is(input, select, textarea),
+:where(body.kaeru-items) .dnd5e2.item-sheet :is(input, select, textarea),
+:where(body.kaeru-items) .dnd5e.sheet.item :is(input, select, textarea) {
+    background: #F3E7CF !important;
+    color: #443C34 !important;
+    border: 1px solid #B59B79 !important;
+    border-radius: 4px !important;
+}
+/* Opciones de los desplegables */
+:where(body.kaeru-items) .dnd5e2:where(.item, .item-sheet) select option,
+:where(body.kaeru-sheets) .dnd5e2:where(.actor, .roll-configuration, .activity-usage):where(:not(.item, .item-sheet)) select option,
+:where(body.kaeru-items) .dnd5e.sheet.item select option {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+}
+/* Etiquetas de los campos */
+:where(body.kaeru-items) .dnd5e2.sheet.item label,
+:where(body.kaeru-items) .dnd5e2.item-sheet label,
+:where(body.kaeru-items) .dnd5e.sheet.item label {
+    color: #58744F !important;
+}
+/* Textos explicativos */
+:where(body.kaeru-items) .dnd5e2.sheet.item :is(.hint, .notes),
+:where(body.kaeru-items) .dnd5e2.item-sheet :is(.hint, .notes),
+:where(body.kaeru-items) .dnd5e.sheet.item :is(.hint, .notes) {
+    color: #75634F !important;
+}
+/* Recuadros de las secciones */
+:where(body.kaeru-items) .dnd5e2.sheet.item fieldset,
+:where(body.kaeru-items) .dnd5e2.item-sheet fieldset,
+:where(body.kaeru-items) .dnd5e.sheet.item fieldset {
+    border-color: #B59B79 !important;
+}
+/* Títulos de las secciones */
+:where(body.kaeru-items) .dnd5e2.sheet.item legend,
+:where(body.kaeru-items) .dnd5e2.item-sheet legend,
+:where(body.kaeru-items) .dnd5e.sheet.item legend {
+    color: #58744F !important;
+    font-weight: bold !important;
+}
+/* Campo seleccionado */
+:where(body.kaeru-items) .dnd5e2.sheet.item :is(input, select, textarea):focus,
+:where(body.kaeru-items) .dnd5e2.item-sheet :is(input, select, textarea):focus,
+:where(body.kaeru-items) .dnd5e.sheet.item :is(input, select, textarea):focus {
+    border-color: #6F8F63 !important;
+    box-shadow: 0 0 4px #6F8F6366 !important;
+}
+/* Pestañas de navegación */
+:where(body.kaeru-items) .dnd5e2.sheet.item .tabs a,
+:where(body.kaeru-items) .dnd5e2.item-sheet .tabs a,
+:where(body.kaeru-items) .dnd5e.sheet.item .tabs a {
+    color: #8B6848 !important;
+}
+
+:where(body.kaeru-items) .dnd5e2.sheet.item .tabs a.active,
+:where(body.kaeru-items) .dnd5e2.item-sheet .tabs a.active,
+:where(body.kaeru-items) .dnd5e.sheet.item .tabs a.active {
+    color: #58744F !important;
+    border-color: #58744F !important;
+    font-weight: bold !important;
+}
+/* ===== KAERU - ETIQUETAS Y CAMPOS ESPECIALES ===== */
+/* Etiquetas del tipo de objeto y daño */
+:where(body.kaeru-items) .dnd5e2.sheet.item :is(.tag, .pill, .chip),
+:where(body.kaeru-items) .dnd5e2.item-sheet :is(.tag, .pill, .chip),
+:where(body.kaeru-items) .dnd5e.sheet.item :is(.tag, .pill, .chip) {
+    background: #F3E7CF !important;
+    color: #58744F !important;
+    border: 1px solid #B59B79 !important;
+    border-radius: 4px !important;
+}
+/* Texto e iconos interiores de las etiquetas */
+:where(body.kaeru-items) .dnd5e2.sheet.item :is(.tag, .pill, .chip) *,
+:where(body.kaeru-items) .dnd5e2.item-sheet :is(.tag, .pill, .chip) *,
+:where(body.kaeru-items) .dnd5e.sheet.item :is(.tag, .pill, .chip) * {
+    color: #58744F !important;
+}
+/* Etiquetas de campos de selección múltiple */
+:where(body.kaeru-items) .dnd5e2.sheet.item multi-select .tag,
+:where(body.kaeru-items) .dnd5e.sheet.item multi-select .tag {
+    background: #F3E7CF !important;
+    color: #443C34 !important;
+    border: 1px solid #B59B79 !important;
+}
+/* Botones auxiliares de los campos */
+:where(body.kaeru-items) .dnd5e2.sheet.item .form-fields button,
+:where(body.kaeru-items) .dnd5e2.item-sheet .form-fields button,
+:where(body.kaeru-items) .dnd5e.sheet.item .form-fields button {
+    background: #E5D5B8 !important;
+    color: #58744F !important;
+    border-color: #B59B79 !important;
+}
+/* KAERU - Escudo de clase de armadura */
+:where(body.kaeru-sheets) .sheet-body .sidebar .stats .ac-badge.badge {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M2 2 H62 V32 Q62 48 32 62 Q2 48 2 32 Z' fill='%23F3E7CF' stroke='%238B6848' stroke-width='2'/%3E%3C/svg%3E") center / 100% 100% no-repeat !important;
+    border: none !important;
+    clip-path: none !important;
+    mask: none !important;
+    filter: none !important;
+}
+
+:where(body.kaeru-sheets) .sheet-body .sidebar .stats .ac-badge.badge > div {
+    background: transparent !important;
+    color: #58744F !important;
+}
+/* KAERU - Tarjetas de identidad del personaje */
+:where(body.kaeru-sheets) .sheet-body .pills-lg .pill-lg.texture {
+    background: linear-gradient( 90deg, #E5D5B8, #FAF3E4 ) !important;
+    border: 1px solid #B59B79 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+/* Eliminar texturas superpuestas */
+:where(body.kaeru-sheets) .sheet-body .pills-lg .pill-lg.texture::before,
+:where(body.kaeru-sheets) .sheet-body .pills-lg .pill-lg.texture::after {
+    background: none !important;
+    background-image: none !important;
+}
+/* Nombre principal */
+:where(body.kaeru-sheets) .sheet-body .pills-lg .pill-lg .title {
+    color: #58744F !important;
+    text-shadow: none !important;
+}
+/* Texto secundario */
+:where(body.kaeru-sheets) .sheet-body .pills-lg .pill-lg .subtitle {
+    color: #75634F !important;
+}
+/* Tarjetas vacías: añadir especie o trasfondo */
+:where(body.kaeru-sheets) .sheet-body .pills-lg .pill-lg.empty {
+    background: #F3E7CF !important;
+    border: 1px dashed #B59B79 !important;
+    color: #8B6848 !important;
+    border-radius: 6px !important;
+}
+/* KAERU - Etiqueta de clase de armadura */
+:where(body.kaeru-sheets) .sheet-body .sidebar .stats .ac-badge.badge {
+    position: relative !important;
+}
+
+:where(body.kaeru-sheets) .sheet-body .sidebar .stats .ac-badge.badge > div::before {
+    content: "CA";
+    position: absolute;
+    top: 5px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1;
+    color: #443C34;
+    pointer-events: none;
+}
+
+:where(body.kaeru-sheets) .sheet-body .sidebar .stats .ac-badge.badge > div {
+    padding-top: 8px !important;
+}
+/* ===== KAERU - BARRA LATERAL DE FOUNDRY ===== */
+/* Fondo general de la barra lateral */
+:where(body.kaeru-sidebar) #sidebar {
+    color: #443C34 !important;
+    border-color: #8B6848 !important;
+    --color-text-primary: #443C34;
+    --color-text-secondary: #75634F;
+    --color-text-emphatic: #443C34;
+    --color-text-subtle: #75634F;
+}
+/* Fondo de las pestañas */
+:where(body.kaeru-sidebar) #sidebar .sidebar-tab {
+    color: #443C34 !important;
+}
+/* Barra superior de navegación */
+:where(body.kaeru-sidebar) #sidebar-tabs {
+    border-color: #8B6848 !important;
+}
+/* Botones de navegación al pasar el ratón */
+/* Cabeceras de los directorios */
+:where(body.kaeru-sidebar) #sidebar .directory-header,
+:where(body.kaeru-sidebar) #sidebar .directory-footer {
+    background: #F3E7CF !important;
+    color: #443C34 !important;
+}
+/* Botones de los directorios */
+:where(body.kaeru-sidebar) #sidebar .directory-header button,
+:where(body.kaeru-sidebar) #sidebar .directory-footer button {
+    background: #6F8F63 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #58744F !important;
+    border-radius: 5px !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar .directory-header button:hover,
+:where(body.kaeru-sidebar) #sidebar .directory-footer button:hover {
+    background: #58744F !important;
+}
+/* Campos de búsqueda y formularios */
+:where(body.kaeru-sidebar) #sidebar :is(input, select, textarea) {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+    border-color: #B59B79 !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar input::placeholder,
+:where(body.kaeru-sidebar) #sidebar textarea::placeholder {
+    color: #75634F !important;
+}
+/* Listados de documentos */
+:where(body.kaeru-sidebar) #sidebar .directory-list {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+}
+/* Carpetas */
+:where(body.kaeru-sidebar) #sidebar .folder > .folder-header {
+    background: #E5D5B8 !important;
+    color: #443C34 !important;
+    border-bottom: 1px solid #B59B79 !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar .folder-header :is(h3, a, i) {
+    color: #443C34 !important;
+}
+/* Documentos dentro de los directorios */
+:where(body.kaeru-sidebar) #sidebar .directory-item.document {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+    border-bottom: 1px solid #E5D5B8 !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar .directory-item .entry-name {
+    color: #443C34 !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar .directory-item.document:hover {
+    background: #E5D5B8 !important;
+}
+/* Compendios */
+:where(body.kaeru-sidebar) #sidebar .compendium {
+    color: #443C34 !important;
+    border-color: #B59B79 !important;
+}
+/* Configuración */
+:where(body.kaeru-sidebar) #sidebar #settings {
+    background: #F3E7CF !important;
+    color: #443C34 !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar #settings button {
+    background: #6F8F63 !important;
+    color: #FFFFFF !important;
+    border-color: #58744F !important;
+}
+/* Área de escritura del chat */
+:where(body.kaeru-sidebar) #sidebar #chat-message {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+    border: 1px solid #B59B79 !important;
+}
+/* Barras de desplazamiento */
+:where(body.kaeru-sidebar) #sidebar ::-webkit-scrollbar-thumb {
+    background: #B59B79 !important;
+    border-radius: 5px;
+}
+
+:where(body.kaeru-sidebar) #sidebar ::-webkit-scrollbar-track {
+    background: #F3E7CF !important;
+}
+/* KAERU - Barra de navegación transparente */
+:where(body.kaeru-sidebar) #sidebar {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+:where(body.kaeru-sidebar) #sidebar-tabs {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+/* Mantener el fondo beige del contenido */
+:where(body.kaeru-sidebar) #sidebar .sidebar-tab {
+    background: #F3E7CF !important;
+}
+/* Iconos de navegación */
+:where(body.kaeru-sidebar) #sidebar-tabs :is(a, button) {
+    background: rgba(68, 60, 52, 0.65) !important;
+    color: #FAF3E4 !important;
+    border-radius: 5px !important;
+}
+/* Pestaña seleccionada */
+:where(body.kaeru-sidebar) #sidebar-tabs :is(a, button).active {
+    background: #58744F !important;
+    color: #FFFFFF !important;
+    border-color: #E5B85C !important;
+}
+/* Efecto al pasar el ratón */
+:where(body.kaeru-sidebar) #sidebar-tabs :is(a, button):hover {
+    background: #6F8F63 !important;
+    color: #FFFFFF !important;
+}
+/* ===== KAERU - NITIDEZ DE LA BARRA LATERAL ===== */
+/* Nombres de carpetas */
+:where(body.kaeru-sidebar) #sidebar .folder-header,
+:where(body.kaeru-sidebar) #sidebar .folder-header :is(h3, a, span) {
+    color: #443C34 !important;
+    text-shadow: none !important;
+    font-weight: 600 !important;
+}
+/* Nombres de documentos */
+:where(body.kaeru-sidebar) #sidebar .directory-item .entry-name,
+:where(body.kaeru-sidebar) #sidebar .directory-item .entry-name a {
+    color: #443C34 !important;
+    text-shadow: none !important;
+}
+/* Iconos de las carpetas */
+:where(body.kaeru-sidebar) #sidebar .folder-header i {
+    color: #8B6848 !important;
+    text-shadow: none !important;
+    filter: none !important;
+}
+/* Iconos de permisos y visibilidad */
+:where(body.kaeru-sidebar) #sidebar .directory-item :is(.ownership, .visibility) {
+    color: #8B6848 !important;
+    text-shadow: none !important;
+}
+/* Botones de creación */
+:where(body.kaeru-sidebar) #sidebar .directory-header button {
+    background: #58744F !important;
+    color: #FFFFFF !important;
+    text-shadow: none !important;
+}
+/* ===== KAERU - TARJETAS DE COMPENDIOS ===== */
+/* Títulos de los compendios */
+:where(body.kaeru-sidebar) #sidebar .compendium :is(h3, h4, a, .pack-title, .entry-name) {
+    color: #FAF3E4 !important;
+    text-shadow: 0 1px 3px #000000, 0 0 5px #000000 !important;
+    font-weight: 700 !important;
+}
+/* Iconos de los compendios */
+:where(body.kaeru-sidebar) #sidebar .compendium i {
+    color: #FAF3E4 !important;
+}
+/* Etiqueta del sistema de juego */
+:where(body.kaeru-sidebar) #sidebar .compendium :is(.package, .package-name) {
+    background: #443C34 !important;
+    color: #FAF3E4 !important;
+    text-shadow: none !important;
+}
+/* KAERU - Unificar el fondo de las tarjetas del chat */
+:where(body.kaeru-chat) .chat-message :is(
+    .chat-card,
+    .item-card,
+    .card-header,
+    .card-content,
+    .description
+) {
+    background: transparent !important;
+}
+/* ===== KAERU - NAVEGACIÓN Y MODO EDICIÓN ===== */
+/* Contenedor de pestañas laterales */
+:where(body.kaeru-sheets) .dnd5e2.sheet.actor .sheet-tabs,
+:where(body.kaeru-sheets) .dnd5e2.sheet.actor .tabs-right {
+    background: #E5D5B8 !important;
+    border: 1px solid #8B6848 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+/* Interruptor del modo edición */
+:where(body.kaeru-sheets) .dnd5e2.sheet.actor .mode-toggle,
+:where(body.kaeru-sheets) .dnd5e2.sheet.actor .sheet-mode {
+    background: #E5D5B8 !important;
+    border: 1px solid #8B6848 !important;
+    color: #58744F !important;
+    box-shadow: none !important;
+}
+/* Icono del modo edición */
+:where(body.kaeru-sheets) .dnd5e2.sheet.actor .mode-toggle i,
+:where(body.kaeru-sheets) .dnd5e2.sheet.actor .sheet-mode i {
+    color: #58744F !important;
+    text-shadow: none !important;
+}
+/* ===== PUNTOS DE EXPERIENCIA ===== */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .xp-label,
+:where(body.kaeru-sheets) .dnd5e2.actor .xp-label .value,
+:where(body.kaeru-sheets) .dnd5e2.actor .xp-label .separator,
+:where(body.kaeru-sheets) .dnd5e2.actor .xp-label .max {
+    color: #FAF3E4 !important;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+    text-shadow: 0 1px 3px #443C34,
+                 0 0 4px #443C34 !important;
+    opacity: 1 !important;
+}
+/* ===== TARJETA DE LANZAMIENTO DE CONJUROS ===== */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card {
+    width: auto !important;
+    min-width: 320px !important;
+    max-width: 100% !important;
+    background: #FAF3E4 !important;
+    border: 1px solid #8B6848 !important;
+    border-radius: 6px !important;
+    box-shadow: 0 2px 6px rgba(68, 60, 52, 0.25);
+}
+
+/* Cabecera verde Kaeru */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card .header {
+    background: #58744F !important;
+    padding: 8px 10px !important;
+    border-radius: 5px 5px 0 0;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card .header h3 {
+    color: #FAF3E4 !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+}
+
+/* Distribución de las columnas */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card .info {
+    display: flex !important;
+    justify-content: space-between !important;
+    background: #FAF3E4 !important;
+    padding: 8px 4px !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card .info > div {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    padding: 0 6px !important;
+    text-align: center;
+}
+
+/* Etiquetas */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card .info .label {
+    color: #58744F !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+}
+
+/* Valores */
+
+:where(body.kaeru-sheets) .dnd5e2.actor .spellcasting.card .info .value {
+    color: #443C34 !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    white-space: nowrap;
+}
+/* ===== FIN — KAERU v4 ===== */
+
+/* ===== v0.1.3 — CONFIGURACIÓN DE TIRADAS ===== */
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) {
+    background: #58744F !important;
+    color: #443C34 !important;
+    --color-text-primary: #443C34;
+    --color-text-secondary: #75634F;
+    --color-form-label: #58744F;
+    --color-form-hint: #75634F;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) > .window-header {
+    position: relative !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    flex-shrink: 0 !important;
+    align-items: flex-start !important;
+    background: #58744F !important;
+    color: #FAF3E4 !important;
+    padding: 6px 10px !important;
+    margin-bottom: 0 !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .window-title {
+    position: absolute !important;
+    top: 10px !important;
+    bottom: auto !important;
+    left: 36px !important;
+    right: 60px !important;
+    text-align: center !important;
+    line-height: 26px !important;
+    font-size: 19px !important;
+    color: #FAF3E4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-self: center !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .window-subtitle {
+    position: absolute !important;
+    top: 42px !important;
+    bottom: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    text-align: center !important;
+    line-height: 24px !important;
+    font-size: 16px !important;
+    color: #FAF3E4 !important;
+    background: transparent !important;
+    margin-top: 0 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) :is(.window-icon, .header-control) {
+    color: #FAF3E4 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .header-control:hover {
+    color: #E5D5B8 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) > .window-content {
+    margin-top: 0 !important;
+    padding-top: 8px !important;
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) :is(label, .label, .form-group, .hint) {
+    color: #443C34 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .form-group > label {
+    color: #443C34 !important;
+    font-weight: 600 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .formula-line .label {
+    color: #8B6848 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) fieldset {
+    background: #F3E7CF !important;
+    border: 1px solid #8B6848 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) fieldset legend {
+    color: #58744F !important;
+    font-weight: 700 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) :is(input, select) {
+    background: #FFFDF7 !important;
+    color: #443C34 !important;
+    border-color: #8B6848 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) :is(footer, .dialog-buttons, .form-footer) button,
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) button[type="submit"] {
+    background: #58744F !important;
+    color: #FAF3E4 !important;
+    border: 1px solid #58744F !important;
+    font-weight: 700 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) :is(footer, .dialog-buttons, .form-footer) button:hover,
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) button[type="submit"]:hover {
+    background: #6F8F63 !important;
+    border-color: #6F8F63 !important;
+    color: #FFFFFF !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) button:is([data-action="critical"], [data-action="rollCritical"], [data-button="critical"], [value="critical"]) {
+    background: #8B6848 !important;
+    border-color: #725438 !important;
+    color: #FAF3E4 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) :is(.die, .dice-icon, .die-icon, dnd5e-icon) {
+    --icon-fill: #58744F;
+    color: #58744F !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .dice li img {
+    filter: brightness(0) saturate(100%) invert(53%) sepia(18%) saturate(648%) hue-rotate(60deg) brightness(94%) contrast(87%) !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2:is(.roll-configuration, .activity-usage) .dice li .label {
+    background: #58744F !important;
+    color: #FAF3E4 !important;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+    text-shadow: none !important;
+    border-radius: 4px !important;
+    padding: 3px 7px !important;
+}
+
+/* ===== v0.1.2 — CLASE Y NIVEL SOBRE EL BANNER ===== */
+:where(body.kaeru-sheets) .dnd5e2.actor .sheet-header .left > .class {
+    color: #FAF3E4 !important;
+    font-weight: 700 !important;
+    text-shadow: 0 1px 3px #443C34,
+                 0 0 4px #443C34 !important;
+    opacity: 1 !important;
+}
+
+/* ===== v0.1.6 — Independencia del tema nativo ===== */
+:where(body.kaeru-sheets) .dnd5e2.actor,
+:where(body.kaeru-sheets) .dnd5e2.actor > .window-content {
+    background-color: #FAF3E4 !important;
+    background-image: none !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.actor .sheet-body {
+    background: transparent !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage {
+    background: #FAF3E4 !important;
+    color: #443C34 !important;
+    color-scheme: light !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage > .window-header {
+    background: #58744F !important;
+    color: #FAF3E4 !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    flex-shrink: 0 !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage .window-title {
+    color: #FAF3E4 !important;
+    top: 10px !important;
+    bottom: auto !important;
+    font-size: 19px !important;
+    line-height: 26px !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage .window-subtitle {
+    color: #FAF3E4 !important;
+    background: transparent !important;
+    top: 42px !important;
+    bottom: auto !important;
+    line-height: 24px !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage :is(.header-control, .window-icon) {
+    color: #FAF3E4 !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage > .window-content {
+    background: #FAF3E4 !important;
+    margin-top: 0 !important;
+    padding-top: 8px !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage fieldset {
+    background: #F3E7CF !important;
+    border: 1px solid #8B6848 !important;
+    border-radius: 6px !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage legend {
+    color: #58744F !important;
+    font-weight: 700 !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage label {
+    color: #443C34 !important;
+    font-weight: 600 !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage select,
+:where(body.kaeru-sheets) .dnd5e2.activity-usage select option {
+    background-color: #FAF3E4 !important;
+    color: #443C34 !important;
+    border-color: #8B6848 !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage button[data-action="use"] {
+    background: #58744F !important;
+    color: #FAF3E4 !important;
+    border: 1px solid #58744F !important;
+    font-weight: 700 !important;
+}
+:where(body.kaeru-sheets) .dnd5e2.activity-usage button[data-action="use"]:hover {
+    background: #6F8F63 !important;
+    border-color: #6F8F63 !important;
+    color: #FFFFFF !important;
+}
+
+body.kaeru-sheets .dnd5e2.actor button[data-action="equip"].active, body.kaeru-sheets .dnd5e2.actor button[data-action="equip"].active i {color:#58744F!important;opacity:1!important;}
+body.kaeru-sheets .dnd5e2.actor button[data-action="equip"]:not(.active), body.kaeru-sheets .dnd5e2.actor button[data-action="equip"]:not(.active) i {color:#A89B8C!important;opacity:.65!important;}
+body.kaeru-currency .dnd5e2 .currency .currency.gp::before {content:"☀"!important;color:#E5B85C!important;}
+body.kaeru-currency .dnd5e2 .currency .currency.sp::before {content:"☾"!important;color:#6E9BA8!important;}
+body.kaeru-currency .dnd5e2 .currency .currency.cp::before {content:"✦"!important;color:#8B6848!important;}
+body.kaeru-currency .dnd5e2 .currency .currency:is(.gp,.sp,.cp) {font-family:"Segoe UI Symbol",sans-serif!important;font-size:23px!important;}
+
+/* Kaeru - Ajuste definitivo de monedas */
+body.kaeru-currency .dnd5e2.actor label:has(> i.currency) {
+    display: flex !important;
+    align-items: center !important;
+    flex: 1 !important;
+    background: transparent !important;
+    min-width: 0 !important;
+}
+
+body.kaeru-currency .dnd5e2.actor label > i.currency {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    flex-shrink: 0 !important;
+    width: 26px !important;
+    height: 26px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+body.kaeru-currency .dnd5e2.actor label > i.currency::before {
+    position: static !important;
+    transform: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 17px !important;
+    line-height: 1 !important;
+}
+
+body.kaeru-currency .dnd5e2.actor label:has(> i.currency.pp):has(input[value="0"]),
+body.kaeru-currency .dnd5e2.actor label:has(> i.currency.ep):has(input[value="0"]) {
+    display: none !important;
+}
+
+body.kaeru-currency .dnd5e2.actor label:has(> i.currency) > input {
+    flex: 1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    background: #FAF3E4 !important;
+}
+
+body.kaeru-currency .dnd5e2.actor section.currency label > input {
+    max-width: none !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    flex: 1 !important;
+}
+
+/* ==================================================
+   KAERU — AJUSTES FINALES DE BANNERS Y PNJ
+   Añadidos respecto al CSS base del módulo.
+   ================================================== */
+
+/* Banner PNJ: extenderlo por detrás de la cabecera superior */
+:where(body.kaeru-banner) .dnd5e2.actor.npc .sheet-header {
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+:where(body.kaeru-banner) .dnd5e2.actor.npc .sheet-header::before {
+    content: "";
+    position: absolute;
+    top: -38px;
+    left: 0;
+    right: 0;
+    height: calc(100% + 38px);
+    background-image: url("https://foundry14.los5indomitos.es/worlds/kaeru/pictures/banner_bn2.jpg");
+    background-size: cover;
+    background-position: center 35%;
+    background-repeat: no-repeat;
+    z-index: -1;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, rgba(0,0,0,.85) 70%, rgba(0,0,0,.45) 85%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 55%, rgba(0,0,0,.85) 70%, rgba(0,0,0,.45) 85%, transparent 100%);
+}
+
+:where(body.kaeru-banner) .dnd5e2.actor.npc > .window-header {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* Estadísticas y tarjeta de características transparentes sobre el banner PNJ */
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .sheet-header .right.stats,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .sheet-header .right.stats > .middle.ability-scores.card,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .sheet-header .right.stats > .middle.ability-scores {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .sheet-header .right.stats > .middle.ability-scores {
+    display: flex !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .sheet-header .right.stats > .middle.ability-scores > .ability-score {
+    border-radius: 50% !important;
+}
+
+/* Texto de nombre, tipo y desafío del PNJ sobre el banner */
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .document-name,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .labels,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .labels li,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .labels li span,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .proficiency,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .proficiency span,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .proficiency strong,
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .right.stats > .top .cr-badge {
+    color: #FFF3D4 !important;
+    -webkit-text-fill-color: #FFF3D4 !important;
+    text-shadow: 1px 1px 3px #443C34, 0 0 5px #443C34 !important;
+}
+
+/* Escudo CA PNJ con el mismo contorno del diseño Kaeru */
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .ac-badge {
+    position: relative !important;
+    border: none !important;
+    clip-path: none !important;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M2 2 H62 V32 Q62 48 32 62 Q2 48 2 32 Z' fill='%23F3E7CF' stroke='%238B6848' stroke-width='2'/%3E%3C/svg%3E") no-repeat center / 100% 100% !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor.npc .ac-badge::before {
+    content: "CA";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    transform: translateY(-8px);
+    font-family: "Alegreya", Georgia, serif !important;
+    letter-spacing: .5px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #8B6848;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Banner PJ: degradado inferior para integrarlo con el fondo */
+:where(body.kaeru-banner) .dnd5e2.actor:not(.npc) .sheet-header {
+    position: relative !important;
+    isolation: isolate;
+    background-image: none !important;
+}
+
+:where(body.kaeru-banner) .dnd5e2.actor:not(.npc) .sheet-header::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: calc(100% + 40px);
+    background-image: url("https://foundry14.los5indomitos.es/worlds/kaeru/pictures/banner_kaeru.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 20%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, rgba(0,0,0,.85) 70%, rgba(0,0,0,.45) 85%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 55%, rgba(0,0,0,.85) 70%, rgba(0,0,0,.45) 85%, transparent 100%);
+    pointer-events: none;
+}
+
+:where(body.kaeru-banner) .dnd5e2.actor:not(.npc) .sheet-header > .left,
+:where(body.kaeru-banner) .dnd5e2.actor:not(.npc) .sheet-header > .right {
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+:where(body.kaeru-sheets) .dnd5e2.actor:not(.npc) .sheet-header .left > .class {
+    color: #FAF3E4 !important;
+    -webkit-text-fill-color: #FAF3E4 !important;
+    font-weight: 700 !important;
+    text-shadow: 0 1px 3px #443C34, 0 0 4px #443C34 !important;
+    opacity: 1 !important;
+}
+
