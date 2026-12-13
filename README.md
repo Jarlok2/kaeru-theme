@@ -19,6 +19,7 @@ Activa el módulo en tu mundo D&D 5e, selecciona las reglas de 2014 y recarga. S
 ## Capturas de pantalla
 
 <img width="897" height="982" alt="image" src="https://github.com/user-attachments/assets/fb97bbe4-7ec7-4c94-bb3e-9994597950ef" />
+<img width="781" height="777" alt="image" src="https://github.com/user-attachments/assets/40971090-daed-4b84-b13a-de66b97193cb" />
 <img width="346" height="694" alt="image" src="https://github.com/user-attachments/assets/bcb906e9-00ce-4bdd-a068-ed6cf5c3865c" />
 <img width="341" height="803" alt="image" src="https://github.com/user-attachments/assets/3f400419-4452-42c0-a032-8baf75620604" />
 
