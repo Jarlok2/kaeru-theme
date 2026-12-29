@@ -14,7 +14,7 @@ En la pantalla de configuración de Foundry, abre Módulos adicionales → Insta
 https://github.com/Jarlok2/kaeru-theme/releases/latest/download/module.json
 ```
 
-Activa el módulo en tu mundo D&D 5e, selecciona las reglas de 2014 y recarga. Si utilizabas CSS de pruebas de Kaeru, desactívalo. Para instalación manual, extrae el ZIP en Data/modules, de forma que module.json quede en Data/modules/kaeru-theme/module.json, con Foundry detenido.
+Activa el módulo en tu mundo D&D 5e, selecciona las reglas de 2014 y recarga. Para instalación manual, extrae el ZIP en Data/modules, de forma que module.json quede en Data/modules/kaeru-theme/module.json, con Foundry detenido.
 
 ## Capturas de pantalla
 
